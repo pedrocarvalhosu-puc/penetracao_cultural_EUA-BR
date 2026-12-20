@@ -18,7 +18,7 @@ O trabalho é descritivo: não há treino de modelos. As perguntas (H1, H2) e as
 
 ## Como executar
 
-1. Abra o notebook no Google Colab: **[[PREENCHER: link do Colab]]**
+1. Abra o notebook no Google Colab: https://colab.research.google.com/drive/1SweloQF2UWzRWEZcQnO2pvw7pj7vbulx?usp=sharing
 2. Menu *Ambiente de execução → Executar tudo*.
 
 Não é preciso subir nenhum arquivo nem usar credenciais. O notebook lê os dados direto deste repositório pelo endereço *raw* do GitHub. As dependências (`pandas`, `numpy`, `matplotlib`) já vêm instaladas no Colab, e as versões usadas aparecem na seção 3 do notebook.
